@@ -1,0 +1,1 @@
+Successfully completed the Content Marketing Essentials for SEO and AI Search certification from Semrush Academy. Gained in-depth knowledge of content strategy, SEO fundamentals, and AI-driven search optimization techniques to enhance digital visibility and audience engagement
